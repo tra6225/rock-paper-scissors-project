@@ -1,0 +1,42 @@
+body{
+  background-color: rgb(0, 0, 0);
+  color: white;
+  font-family: Arial;
+}
+
+.display-calculation {
+  font-size: 45px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.number-button {
+  font-size: 26px;
+  background-color: rgb(51, 51, 51);
+  border: none;
+  color: white;
+  width: 60px;
+  height: 60px;
+  border-radius: 60px;
+  margin-right: 4px;
+}
+
+.orange-button {
+  background: rgb(254, 160, 10);
+  color: white;
+  border: none;
+  width: 60px;
+  height: 60px;
+  border-radius: 60px;
+  font-size: 26px;
+}
+
+.clear-button {
+  color: white;
+  background-color: rgb(51, 51, 51); 
+  border: none;
+  width: 60px;
+  height: 60px;
+  border-radius: 60px;
+  font-size: 17px;
+}
